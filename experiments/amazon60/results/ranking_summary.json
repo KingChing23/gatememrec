@@ -1,0 +1,3864 @@
+{
+  "arms": {
+    "A1": {
+      "pooled": {
+        "by_source": {
+          "fallback": {
+            "hit_counts": {
+              "hit_at_1": 4,
+              "hit_at_3": 7,
+              "hit_at_5": 8
+            },
+            "hit_rates": {
+              "hr_at_1": 0.08333333333333333,
+              "hr_at_3": 0.14583333333333334,
+              "hr_at_5": 0.16666666666666666
+            },
+            "ndcg_at_5": 0.13082587641560237,
+            "task_count": 48
+          },
+          "model": {
+            "hit_counts": {
+              "hit_at_1": 1,
+              "hit_at_3": 4,
+              "hit_at_5": 4
+            },
+            "hit_rates": {
+              "hr_at_1": 0.08333333333333333,
+              "hr_at_3": 0.3333333333333333,
+              "hr_at_5": 0.3333333333333333
+            },
+            "ndcg_at_5": 0.20833333333333334,
+            "task_count": 12
+          }
+        },
+        "hit_counts": {
+          "hit_at_1": 5,
+          "hit_at_3": 11,
+          "hit_at_5": 12
+        },
+        "hit_rates": {
+          "hr_at_1": 0.08333333333333333,
+          "hr_at_3": 0.18333333333333332,
+          "hr_at_5": 0.2
+        },
+        "ndcg_at_5": 0.1463273677991486,
+        "task_count": 60
+      },
+      "scenarios": {
+        "classic": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 3,
+                "hit_at_3": 3,
+                "hit_at_5": 4
+              },
+              "hit_rates": {
+                "hr_at_1": 0.2,
+                "hr_at_3": 0.2,
+                "hr_at_5": 0.26666666666666666
+              },
+              "ndcg_at_5": 0.22579018714896945,
+              "task_count": 15
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 1,
+                "hit_at_3": 2,
+                "hit_at_5": 2
+              },
+              "hit_rates": {
+                "hr_at_1": 0.2,
+                "hr_at_3": 0.4,
+                "hr_at_5": 0.4
+              },
+              "ndcg_at_5": 0.3,
+              "task_count": 5
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 4,
+            "hit_at_3": 5,
+            "hit_at_5": 6
+          },
+          "hit_rates": {
+            "hr_at_1": 0.2,
+            "hr_at_3": 0.25,
+            "hr_at_5": 0.3
+          },
+          "ndcg_at_5": 0.2443426403617271,
+          "task_count": 20
+        },
+        "short_term": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 1,
+                "hit_at_5": 1
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.0625,
+                "hr_at_5": 0.0625
+              },
+              "ndcg_at_5": 0.039433109598216096,
+              "task_count": 16
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 2,
+                "hit_at_5": 2
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.5,
+                "hr_at_5": 0.5
+              },
+              "ndcg_at_5": 0.25,
+              "task_count": 4
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 0,
+            "hit_at_3": 3,
+            "hit_at_5": 3
+          },
+          "hit_rates": {
+            "hr_at_1": 0.0,
+            "hr_at_3": 0.15,
+            "hr_at_5": 0.15
+          },
+          "ndcg_at_5": 0.08154648767857288,
+          "task_count": 20
+        },
+        "user_cold_start": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 1,
+                "hit_at_3": 3,
+                "hit_at_5": 3
+              },
+              "hit_rates": {
+                "hr_at_1": 0.058823529411764705,
+                "hr_at_3": 0.17647058823529413,
+                "hr_at_5": 0.17647058823529413
+              },
+              "ndcg_at_5": 0.13305055924370088,
+              "task_count": 17
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 0,
+                "hit_at_5": 0
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.0,
+                "hr_at_5": 0.0
+              },
+              "ndcg_at_5": 0.0,
+              "task_count": 3
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 1,
+            "hit_at_3": 3,
+            "hit_at_5": 3
+          },
+          "hit_rates": {
+            "hr_at_1": 0.05,
+            "hr_at_3": 0.15,
+            "hr_at_5": 0.15
+          },
+          "ndcg_at_5": 0.11309297535714576,
+          "task_count": 20
+        }
+      }
+    },
+    "A1-as-of": {
+      "pooled": {
+        "by_source": {
+          "fallback": {
+            "hit_counts": {
+              "hit_at_1": 3,
+              "hit_at_3": 7,
+              "hit_at_5": 8
+            },
+            "hit_rates": {
+              "hr_at_1": 0.06818181818181818,
+              "hr_at_3": 0.1590909090909091,
+              "hr_at_5": 0.18181818181818182
+            },
+            "ndcg_at_5": 0.13433117776182663,
+            "task_count": 44
+          },
+          "model": {
+            "hit_counts": {
+              "hit_at_1": 0,
+              "hit_at_3": 2,
+              "hit_at_5": 2
+            },
+            "hit_rates": {
+              "hr_at_1": 0.0,
+              "hr_at_3": 0.125,
+              "hr_at_5": 0.125
+            },
+            "ndcg_at_5": 0.07886621919643219,
+            "task_count": 16
+          }
+        },
+        "hit_counts": {
+          "hit_at_1": 3,
+          "hit_at_3": 9,
+          "hit_at_5": 10
+        },
+        "hit_rates": {
+          "hr_at_1": 0.05,
+          "hr_at_3": 0.15,
+          "hr_at_5": 0.16666666666666666
+        },
+        "ndcg_at_5": 0.11954052214438811,
+        "task_count": 60
+      },
+      "scenarios": {
+        "classic": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 3,
+                "hit_at_3": 4,
+                "hit_at_5": 5
+              },
+              "hit_rates": {
+                "hr_at_1": 0.21428571428571427,
+                "hr_at_3": 0.2857142857142857,
+                "hr_at_5": 0.35714285714285715
+              },
+              "ndcg_at_5": 0.28698446862899996,
+              "task_count": 14
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 2,
+                "hit_at_5": 2
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.3333333333333333,
+                "hr_at_5": 0.3333333333333333
+              },
+              "ndcg_at_5": 0.2103099178571525,
+              "task_count": 6
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 3,
+            "hit_at_3": 6,
+            "hit_at_5": 7
+          },
+          "hit_rates": {
+            "hr_at_1": 0.15,
+            "hr_at_3": 0.3,
+            "hr_at_5": 0.35
+          },
+          "ndcg_at_5": 0.2639821033974457,
+          "task_count": 20
+        },
+        "short_term": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 1,
+                "hit_at_5": 1
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.058823529411764705,
+                "hr_at_5": 0.058823529411764705
+              },
+              "ndcg_at_5": 0.03711351491596809,
+              "task_count": 17
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 0,
+                "hit_at_5": 0
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.0,
+                "hr_at_5": 0.0
+              },
+              "ndcg_at_5": 0.0,
+              "task_count": 3
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 0,
+            "hit_at_3": 1,
+            "hit_at_5": 1
+          },
+          "hit_rates": {
+            "hr_at_1": 0.0,
+            "hr_at_3": 0.05,
+            "hr_at_5": 0.05
+          },
+          "ndcg_at_5": 0.031546487678572877,
+          "task_count": 20
+        },
+        "user_cold_start": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 2,
+                "hit_at_5": 2
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.15384615384615385,
+                "hr_at_5": 0.15384615384615385
+              },
+              "ndcg_at_5": 0.09706611593407038,
+              "task_count": 13
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 0,
+                "hit_at_5": 0
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.0,
+                "hr_at_5": 0.0
+              },
+              "ndcg_at_5": 0.0,
+              "task_count": 7
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 0,
+            "hit_at_3": 2,
+            "hit_at_5": 2
+          },
+          "hit_rates": {
+            "hr_at_1": 0.0,
+            "hr_at_3": 0.1,
+            "hr_at_5": 0.1
+          },
+          "ndcg_at_5": 0.06309297535714575,
+          "task_count": 20
+        }
+      }
+    },
+    "A2": {
+      "pooled": {
+        "by_source": {
+          "fallback": {
+            "hit_counts": {
+              "hit_at_1": 3,
+              "hit_at_3": 7,
+              "hit_at_5": 8
+            },
+            "hit_rates": {
+              "hr_at_1": 0.075,
+              "hr_at_3": 0.175,
+              "hr_at_5": 0.2
+            },
+            "ndcg_at_5": 0.1477642955380093,
+            "task_count": 40
+          },
+          "model": {
+            "hit_counts": {
+              "hit_at_1": 3,
+              "hit_at_3": 3,
+              "hit_at_5": 3
+            },
+            "hit_rates": {
+              "hr_at_1": 0.15,
+              "hr_at_3": 0.15,
+              "hr_at_5": 0.15
+            },
+            "ndcg_at_5": 0.15,
+            "task_count": 20
+          }
+        },
+        "hit_counts": {
+          "hit_at_1": 6,
+          "hit_at_3": 10,
+          "hit_at_5": 11
+        },
+        "hit_rates": {
+          "hr_at_1": 0.1,
+          "hr_at_3": 0.16666666666666666,
+          "hr_at_5": 0.18333333333333332
+        },
+        "ndcg_at_5": 0.14850953035867284,
+        "task_count": 60
+      },
+      "scenarios": {
+        "classic": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 3,
+                "hit_at_3": 4,
+                "hit_at_5": 5
+              },
+              "hit_rates": {
+                "hr_at_1": 0.2,
+                "hr_at_3": 0.26666666666666666,
+                "hr_at_5": 0.3333333333333333
+              },
+              "ndcg_at_5": 0.26785217072039996,
+              "task_count": 15
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 1
+              },
+              "hit_rates": {
+                "hr_at_1": 0.2,
+                "hr_at_3": 0.2,
+                "hr_at_5": 0.2
+              },
+              "ndcg_at_5": 0.2,
+              "task_count": 5
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 4,
+            "hit_at_3": 5,
+            "hit_at_5": 6
+          },
+          "hit_rates": {
+            "hr_at_1": 0.2,
+            "hr_at_3": 0.25,
+            "hr_at_5": 0.3
+          },
+          "ndcg_at_5": 0.25088912804029995,
+          "task_count": 20
+        },
+        "short_term": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 1,
+                "hit_at_5": 1
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.07692307692307693,
+                "hr_at_5": 0.07692307692307693
+              },
+              "ndcg_at_5": 0.04853305796703519,
+              "task_count": 13
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 2,
+                "hit_at_3": 2,
+                "hit_at_5": 2
+              },
+              "hit_rates": {
+                "hr_at_1": 0.2857142857142857,
+                "hr_at_3": 0.2857142857142857,
+                "hr_at_5": 0.2857142857142857
+              },
+              "ndcg_at_5": 0.2857142857142857,
+              "task_count": 7
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 2,
+            "hit_at_3": 3,
+            "hit_at_5": 3
+          },
+          "hit_rates": {
+            "hr_at_1": 0.1,
+            "hr_at_3": 0.15,
+            "hr_at_5": 0.15
+          },
+          "ndcg_at_5": 0.13154648767857288,
+          "task_count": 20
+        },
+        "user_cold_start": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 2,
+                "hit_at_5": 2
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.16666666666666666,
+                "hr_at_5": 0.16666666666666666
+              },
+              "ndcg_at_5": 0.10515495892857625,
+              "task_count": 12
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 0,
+                "hit_at_5": 0
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.0,
+                "hr_at_5": 0.0
+              },
+              "ndcg_at_5": 0.0,
+              "task_count": 8
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 0,
+            "hit_at_3": 2,
+            "hit_at_5": 2
+          },
+          "hit_rates": {
+            "hr_at_1": 0.0,
+            "hr_at_3": 0.1,
+            "hr_at_5": 0.1
+          },
+          "ndcg_at_5": 0.06309297535714575,
+          "task_count": 20
+        }
+      }
+    },
+    "A3": {
+      "pooled": {
+        "by_source": {
+          "fallback": {
+            "hit_counts": {
+              "hit_at_1": 3,
+              "hit_at_3": 6,
+              "hit_at_5": 7
+            },
+            "hit_rates": {
+              "hr_at_1": 0.07692307692307693,
+              "hr_at_3": 0.15384615384615385,
+              "hr_at_5": 0.1794871794871795
+            },
+            "ndcg_at_5": 0.13537543763971574,
+            "task_count": 39
+          },
+          "model": {
+            "hit_counts": {
+              "hit_at_1": 3,
+              "hit_at_3": 3,
+              "hit_at_5": 4
+            },
+            "hit_rates": {
+              "hr_at_1": 0.14285714285714285,
+              "hr_at_3": 0.14285714285714285,
+              "hr_at_5": 0.19047619047619047
+            },
+            "ndcg_at_5": 0.16127870510640674,
+            "task_count": 21
+          }
+        },
+        "hit_counts": {
+          "hit_at_1": 6,
+          "hit_at_3": 9,
+          "hit_at_5": 11
+        },
+        "hit_rates": {
+          "hr_at_1": 0.1,
+          "hr_at_3": 0.15,
+          "hr_at_5": 0.18333333333333332
+        },
+        "ndcg_at_5": 0.14444158125305762,
+        "task_count": 60
+      },
+      "scenarios": {
+        "classic": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 3,
+                "hit_at_3": 4,
+                "hit_at_5": 5
+              },
+              "hit_rates": {
+                "hr_at_1": 0.2,
+                "hr_at_3": 0.26666666666666666,
+                "hr_at_5": 0.3333333333333333
+              },
+              "ndcg_at_5": 0.26785217072039996,
+              "task_count": 15
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 1
+              },
+              "hit_rates": {
+                "hr_at_1": 0.2,
+                "hr_at_3": 0.2,
+                "hr_at_5": 0.2
+              },
+              "ndcg_at_5": 0.2,
+              "task_count": 5
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 4,
+            "hit_at_3": 5,
+            "hit_at_5": 6
+          },
+          "hit_rates": {
+            "hr_at_1": 0.2,
+            "hr_at_3": 0.25,
+            "hr_at_5": 0.3
+          },
+          "ndcg_at_5": 0.25088912804029995,
+          "task_count": 20
+        },
+        "short_term": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 1,
+                "hit_at_5": 1
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.07692307692307693,
+                "hr_at_5": 0.07692307692307693
+              },
+              "ndcg_at_5": 0.04853305796703519,
+              "task_count": 13
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 2,
+                "hit_at_3": 2,
+                "hit_at_5": 2
+              },
+              "hit_rates": {
+                "hr_at_1": 0.2857142857142857,
+                "hr_at_3": 0.2857142857142857,
+                "hr_at_5": 0.2857142857142857
+              },
+              "ndcg_at_5": 0.2857142857142857,
+              "task_count": 7
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 2,
+            "hit_at_3": 3,
+            "hit_at_5": 3
+          },
+          "hit_rates": {
+            "hr_at_1": 0.1,
+            "hr_at_3": 0.15,
+            "hr_at_5": 0.15
+          },
+          "ndcg_at_5": 0.13154648767857288,
+          "task_count": 20
+        },
+        "user_cold_start": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 1,
+                "hit_at_5": 1
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.09090909090909091,
+                "hr_at_5": 0.09090909090909091
+              },
+              "ndcg_at_5": 0.05735725032467796,
+              "task_count": 11
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 0,
+                "hit_at_5": 1
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.0,
+                "hr_at_5": 0.1111111111111111
+              },
+              "ndcg_at_5": 0.0429836452482824,
+              "task_count": 9
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 0,
+            "hit_at_3": 1,
+            "hit_at_5": 2
+          },
+          "hit_rates": {
+            "hr_at_1": 0.0,
+            "hr_at_3": 0.05,
+            "hr_at_5": 0.1
+          },
+          "ndcg_at_5": 0.05088912804029996,
+          "task_count": 20
+        }
+      }
+    },
+    "R1": {
+      "pooled": {
+        "by_source": {
+          "fallback": {
+            "hit_counts": {
+              "hit_at_1": 2,
+              "hit_at_3": 5,
+              "hit_at_5": 6
+            },
+            "hit_rates": {
+              "hr_at_1": 0.05405405405405406,
+              "hr_at_3": 0.13513513513513514,
+              "hr_at_5": 0.16216216216216217
+            },
+            "ndcg_at_5": 0.11566600183645713,
+            "task_count": 37
+          },
+          "model": {
+            "hit_counts": {
+              "hit_at_1": 2,
+              "hit_at_3": 7,
+              "hit_at_5": 9
+            },
+            "hit_rates": {
+              "hr_at_1": 0.08695652173913043,
+              "hr_at_3": 0.30434782608695654,
+              "hr_at_5": 0.391304347826087
+            },
+            "ndcg_at_5": 0.24636934239928068,
+            "task_count": 23
+          }
+        },
+        "hit_counts": {
+          "hit_at_1": 4,
+          "hit_at_3": 12,
+          "hit_at_5": 15
+        },
+        "hit_rates": {
+          "hr_at_1": 0.06666666666666667,
+          "hr_at_3": 0.2,
+          "hr_at_5": 0.25
+        },
+        "ndcg_at_5": 0.16576894905220615,
+        "task_count": 60
+      },
+      "scenarios": {
+        "classic": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 2
+              },
+              "hit_rates": {
+                "hr_at_1": 0.1,
+                "hr_at_3": 0.1,
+                "hr_at_5": 0.2
+              },
+              "ndcg_at_5": 0.13868528072345415,
+              "task_count": 10
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 3,
+                "hit_at_5": 4
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.3,
+                "hr_at_5": 0.4
+              },
+              "ndcg_at_5": 0.2279642067948914,
+              "task_count": 10
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 1,
+            "hit_at_3": 4,
+            "hit_at_5": 6
+          },
+          "hit_rates": {
+            "hr_at_1": 0.05,
+            "hr_at_3": 0.2,
+            "hr_at_5": 0.3
+          },
+          "ndcg_at_5": 0.1833247437591728,
+          "task_count": 20
+        },
+        "short_term": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 0,
+                "hit_at_3": 1,
+                "hit_at_5": 1
+              },
+              "hit_rates": {
+                "hr_at_1": 0.0,
+                "hr_at_3": 0.06666666666666667,
+                "hr_at_5": 0.06666666666666667
+              },
+              "ndcg_at_5": 0.042061983571430504,
+              "task_count": 15
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 1,
+                "hit_at_3": 3,
+                "hit_at_5": 3
+              },
+              "hit_rates": {
+                "hr_at_1": 0.2,
+                "hr_at_3": 0.6,
+                "hr_at_5": 0.6
+              },
+              "ndcg_at_5": 0.4,
+              "task_count": 5
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 1,
+            "hit_at_3": 4,
+            "hit_at_5": 4
+          },
+          "hit_rates": {
+            "hr_at_1": 0.05,
+            "hr_at_3": 0.2,
+            "hr_at_5": 0.2
+          },
+          "ndcg_at_5": 0.13154648767857288,
+          "task_count": 20
+        },
+        "user_cold_start": {
+          "by_source": {
+            "fallback": {
+              "hit_counts": {
+                "hit_at_1": 1,
+                "hit_at_3": 3,
+                "hit_at_5": 3
+              },
+              "hit_rates": {
+                "hr_at_1": 0.08333333333333333,
+                "hr_at_3": 0.25,
+                "hr_at_5": 0.25
+              },
+              "ndcg_at_5": 0.18848829226190958,
+              "task_count": 12
+            },
+            "model": {
+              "hit_counts": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 2
+              },
+              "hit_rates": {
+                "hr_at_1": 0.125,
+                "hr_at_3": 0.125,
+                "hr_at_5": 0.25
+              },
+              "ndcg_at_5": 0.1733566009043177,
+              "task_count": 8
+            }
+          },
+          "hit_counts": {
+            "hit_at_1": 2,
+            "hit_at_3": 4,
+            "hit_at_5": 5
+          },
+          "hit_rates": {
+            "hr_at_1": 0.1,
+            "hr_at_3": 0.2,
+            "hr_at_5": 0.25
+          },
+          "ndcg_at_5": 0.18243561571887285,
+          "task_count": 20
+        }
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "after": "A1",
+      "before": "R1",
+      "both_model_count": 8,
+      "change": "Amazon field projection",
+      "changed_prompt_count": 60,
+      "paired_intervals": {
+        "classic": {
+          "hr_at_1": {
+            "delta": 0.15,
+            "interval": [
+              0.0,
+              0.3
+            ]
+          },
+          "hr_at_3": {
+            "delta": 0.05,
+            "interval": [
+              -0.1,
+              0.2
+            ]
+          },
+          "hr_at_5": {
+            "delta": 0.0,
+            "interval": [
+              -0.2,
+              0.2
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": 0.061017896602554286,
+            "interval": [
+              -0.07141771911631854,
+              0.2053605369642814
+            ]
+          }
+        },
+        "pooled": {
+          "hr_at_1": {
+            "delta": 0.016666666666666666,
+            "interval": [
+              -0.05,
+              0.08333333333333333
+            ]
+          },
+          "hr_at_3": {
+            "delta": -0.016666666666666666,
+            "interval": [
+              -0.08333333333333333,
+              0.05
+            ]
+          },
+          "hr_at_5": {
+            "delta": -0.05,
+            "interval": [
+              -0.13333333333333333,
+              0.03333333333333333
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": -0.0194415812530576,
+            "interval": [
+              -0.08243561571887283,
+              0.04127134976190283
+            ]
+          }
+        },
+        "short_term": {
+          "hr_at_1": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": -0.05,
+            "interval": [
+              -0.125,
+              0.0
+            ]
+          }
+        },
+        "user_cold_start": {
+          "hr_at_1": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": -0.1,
+            "interval": [
+              -0.25,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": -0.06934264036172708,
+            "interval": [
+              -0.18868528072345417,
+              0.0
+            ]
+          }
+        }
+      },
+      "source_transitions": {
+        "fallback_to_fallback": 33,
+        "fallback_to_model": 4,
+        "model_to_fallback": 15,
+        "model_to_model": 8
+      }
+    },
+    {
+      "after": "A1-as-of",
+      "before": "A1",
+      "both_model_count": 7,
+      "change": "history categories and snapshot bounds",
+      "changed_prompt_count": 60,
+      "paired_intervals": {
+        "classic": {
+          "hr_at_1": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": 0.05,
+            "interval": [
+              -0.1,
+              0.2
+            ]
+          },
+          "hr_at_5": {
+            "delta": 0.05,
+            "interval": [
+              -0.1,
+              0.2
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": 0.01963946303571863,
+            "interval": [
+              -0.08036053696428137,
+              0.127371901428583
+            ]
+          }
+        },
+        "pooled": {
+          "hr_at_1": {
+            "delta": -0.03333333333333333,
+            "interval": [
+              -0.08333333333333333,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": -0.03333333333333333,
+            "interval": [
+              -0.11666666666666667,
+              0.03333333333333333
+            ]
+          },
+          "hr_at_5": {
+            "delta": -0.03333333333333333,
+            "interval": [
+              -0.11666666666666667,
+              0.03333333333333333
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": -0.026786845654760458,
+            "interval": [
+              -0.08115117077380904,
+              0.02321315434523954
+            ]
+          }
+        },
+        "short_term": {
+          "hr_at_1": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": -0.1,
+            "interval": [
+              -0.25,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": -0.1,
+            "interval": [
+              -0.25,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": -0.05,
+            "interval": [
+              -0.125,
+              0.0
+            ]
+          }
+        },
+        "user_cold_start": {
+          "hr_at_1": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          }
+        }
+      },
+      "source_transitions": {
+        "fallback_to_fallback": 39,
+        "fallback_to_model": 9,
+        "model_to_fallback": 5,
+        "model_to_model": 7
+      }
+    },
+    {
+      "after": "A2",
+      "before": "A1-as-of",
+      "both_model_count": 13,
+      "change": "short- and long-term summaries",
+      "changed_prompt_count": 60,
+      "paired_intervals": {
+        "classic": {
+          "hr_at_1": {
+            "delta": 0.05,
+            "interval": [
+              0.0,
+              0.15
+            ]
+          },
+          "hr_at_3": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": -0.013092975357145754,
+            "interval": [
+              -0.09463946303571863,
+              0.05536053696428137
+            ]
+          }
+        },
+        "pooled": {
+          "hr_at_1": {
+            "delta": 0.05,
+            "interval": [
+              0.0,
+              0.1
+            ]
+          },
+          "hr_at_3": {
+            "delta": 0.016666666666666666,
+            "interval": [
+              -0.03333333333333333,
+              0.06666666666666667
+            ]
+          },
+          "hr_at_5": {
+            "delta": 0.016666666666666666,
+            "interval": [
+              -0.03333333333333333,
+              0.06666666666666667
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": 0.02896900821428475,
+            "interval": [
+              -0.01487982101190621,
+              0.08333333333333333
+            ]
+          }
+        },
+        "short_term": {
+          "hr_at_1": {
+            "delta": 0.1,
+            "interval": [
+              0.0,
+              0.25
+            ]
+          },
+          "hr_at_3": {
+            "delta": 0.1,
+            "interval": [
+              0.0,
+              0.25
+            ]
+          },
+          "hr_at_5": {
+            "delta": 0.1,
+            "interval": [
+              0.0,
+              0.25
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": 0.1,
+            "interval": [
+              0.0,
+              0.25
+            ]
+          }
+        },
+        "user_cold_start": {
+          "hr_at_1": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "source_transitions": {
+        "fallback_to_fallback": 37,
+        "fallback_to_model": 7,
+        "model_to_fallback": 3,
+        "model_to_model": 13
+      }
+    },
+    {
+      "after": "A3",
+      "before": "A2",
+      "both_model_count": 20,
+      "change": "gated writes to long-term preferences",
+      "changed_prompt_count": 11,
+      "paired_intervals": {
+        "classic": {
+          "hr_at_1": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "pooled": {
+          "hr_at_1": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": -0.016666666666666666,
+            "interval": [
+              -0.05,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": -0.004067949105615265,
+            "interval": [
+              -0.012203847316845795,
+              0.0
+            ]
+          }
+        },
+        "short_term": {
+          "hr_at_1": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "user_cold_start": {
+          "hr_at_1": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "hr_at_3": {
+            "delta": -0.05,
+            "interval": [
+              -0.15,
+              0.0
+            ]
+          },
+          "hr_at_5": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "ndcg_at_5": {
+            "delta": -0.012203847316845795,
+            "interval": [
+              -0.03661154195053738,
+              0.0
+            ]
+          }
+        }
+      },
+      "source_transitions": {
+        "fallback_to_fallback": 39,
+        "fallback_to_model": 1,
+        "model_to_model": 20
+      }
+    }
+  ],
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "original_candidate_order": {
+    "hit_counts": {
+      "hit_at_1": 4,
+      "hit_at_3": 8,
+      "hit_at_5": 9
+    },
+    "hit_rates": {
+      "hr_at_1": 0.06666666666666667,
+      "hr_at_3": 0.13333333333333333,
+      "hr_at_5": 0.15
+    },
+    "ndcg_at_5": 0.11517619702533953,
+    "task_count": 60
+  },
+  "rows": [
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_0"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_0"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_0"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_0"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_0"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 2,
+      "scenario": "classic",
+      "task_key": "classic/task_1"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_1"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "classic",
+      "task_key": "classic/task_1"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "classic",
+      "task_key": "classic/task_1"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "classic",
+      "task_key": "classic/task_1"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_2"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_2"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_2"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_2"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_2"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 5,
+      "scenario": "classic",
+      "task_key": "classic/task_3"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 5,
+      "scenario": "classic",
+      "task_key": "classic/task_3"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 5,
+      "scenario": "classic",
+      "task_key": "classic/task_3"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 5,
+      "scenario": "classic",
+      "task_key": "classic/task_3"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 5,
+      "scenario": "classic",
+      "task_key": "classic/task_3"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 16,
+      "scenario": "classic",
+      "task_key": "classic/task_4"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 3,
+      "scenario": "classic",
+      "task_key": "classic/task_4"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 14,
+      "scenario": "classic",
+      "task_key": "classic/task_4"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 14,
+      "scenario": "classic",
+      "task_key": "classic/task_4"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 14,
+      "scenario": "classic",
+      "task_key": "classic/task_4"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 6,
+      "scenario": "classic",
+      "task_key": "classic/task_5"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "classic",
+      "task_key": "classic/task_5"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 6,
+      "scenario": "classic",
+      "task_key": "classic/task_5"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "classic",
+      "task_key": "classic/task_5"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "classic",
+      "task_key": "classic/task_5"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 19,
+      "scenario": "classic",
+      "task_key": "classic/task_6"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_6"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_6"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_6"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_6"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 5,
+      "scenario": "classic",
+      "task_key": "classic/task_7"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_7"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_7"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_7"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_7"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 15,
+      "scenario": "classic",
+      "task_key": "classic/task_8"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 15,
+      "scenario": "classic",
+      "task_key": "classic/task_8"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 15,
+      "scenario": "classic",
+      "task_key": "classic/task_8"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 15,
+      "scenario": "classic",
+      "task_key": "classic/task_8"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 15,
+      "scenario": "classic",
+      "task_key": "classic/task_8"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "classic",
+      "task_key": "classic/task_9"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_9"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 12,
+      "scenario": "classic",
+      "task_key": "classic/task_9"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 12,
+      "scenario": "classic",
+      "task_key": "classic/task_9"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 12,
+      "scenario": "classic",
+      "task_key": "classic/task_9"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_10"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_10"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_10"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_10"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "classic",
+      "task_key": "classic/task_10"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 2,
+      "scenario": "classic",
+      "task_key": "classic/task_11"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_11"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_11"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_11"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_11"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 2,
+      "scenario": "classic",
+      "task_key": "classic/task_12"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 10,
+      "scenario": "classic",
+      "task_key": "classic/task_12"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 2,
+      "scenario": "classic",
+      "task_key": "classic/task_12"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "classic",
+      "task_key": "classic/task_12"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "classic",
+      "task_key": "classic/task_12"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 14,
+      "scenario": "classic",
+      "task_key": "classic/task_13"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 14,
+      "scenario": "classic",
+      "task_key": "classic/task_13"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "parse_error",
+      "final_ranking_source": "fallback",
+      "rank": 14,
+      "scenario": "classic",
+      "task_key": "classic/task_13"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 14,
+      "scenario": "classic",
+      "task_key": "classic/task_13"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 14,
+      "scenario": "classic",
+      "task_key": "classic/task_13"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 16,
+      "scenario": "classic",
+      "task_key": "classic/task_14"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 16,
+      "scenario": "classic",
+      "task_key": "classic/task_14"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 16,
+      "scenario": "classic",
+      "task_key": "classic/task_14"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 16,
+      "scenario": "classic",
+      "task_key": "classic/task_14"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 16,
+      "scenario": "classic",
+      "task_key": "classic/task_14"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 7,
+      "scenario": "classic",
+      "task_key": "classic/task_15"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 7,
+      "scenario": "classic",
+      "task_key": "classic/task_15"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 2,
+      "scenario": "classic",
+      "task_key": "classic/task_15"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_15"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 1,
+      "scenario": "classic",
+      "task_key": "classic/task_15"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "classic",
+      "task_key": "classic/task_16"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "classic",
+      "task_key": "classic/task_16"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "classic",
+      "task_key": "classic/task_16"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "classic",
+      "task_key": "classic/task_16"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "classic",
+      "task_key": "classic/task_16"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_17"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_17"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_17"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_17"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "classic",
+      "task_key": "classic/task_17"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "classic",
+      "task_key": "classic/task_18"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "classic",
+      "task_key": "classic/task_18"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "classic",
+      "task_key": "classic/task_18"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "classic",
+      "task_key": "classic/task_18"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "classic",
+      "task_key": "classic/task_18"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "classic",
+      "task_key": "classic/task_19"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "classic",
+      "task_key": "classic/task_19"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "classic",
+      "task_key": "classic/task_19"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "classic",
+      "task_key": "classic/task_19"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "classic",
+      "task_key": "classic/task_19"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_0"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_0"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_0"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_0"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_0"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 3,
+      "scenario": "short_term",
+      "task_key": "short_term/task_1"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 3,
+      "scenario": "short_term",
+      "task_key": "short_term/task_1"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_1"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_1"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_1"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "short_term",
+      "task_key": "short_term/task_2"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "short_term",
+      "task_key": "short_term/task_2"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "short_term",
+      "task_key": "short_term/task_2"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "short_term",
+      "task_key": "short_term/task_2"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "short_term",
+      "task_key": "short_term/task_2"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 15,
+      "scenario": "short_term",
+      "task_key": "short_term/task_3"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 15,
+      "scenario": "short_term",
+      "task_key": "short_term/task_3"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 12,
+      "scenario": "short_term",
+      "task_key": "short_term/task_3"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 15,
+      "scenario": "short_term",
+      "task_key": "short_term/task_3"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 15,
+      "scenario": "short_term",
+      "task_key": "short_term/task_3"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_4"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_4"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_4"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_4"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_4"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_5"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_5"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_5"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_5"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_5"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_6"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_6"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_6"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_6"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_6"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_7"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_7"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_7"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_7"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_7"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 19,
+      "scenario": "short_term",
+      "task_key": "short_term/task_8"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "short_term",
+      "task_key": "short_term/task_8"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "short_term",
+      "task_key": "short_term/task_8"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 17,
+      "scenario": "short_term",
+      "task_key": "short_term/task_8"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 17,
+      "scenario": "short_term",
+      "task_key": "short_term/task_8"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 1,
+      "scenario": "short_term",
+      "task_key": "short_term/task_9"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 3,
+      "scenario": "short_term",
+      "task_key": "short_term/task_9"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 10,
+      "scenario": "short_term",
+      "task_key": "short_term/task_9"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 1,
+      "scenario": "short_term",
+      "task_key": "short_term/task_9"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 1,
+      "scenario": "short_term",
+      "task_key": "short_term/task_9"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_10"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_10"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_10"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_10"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 9,
+      "scenario": "short_term",
+      "task_key": "short_term/task_10"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_11"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_11"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_11"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_11"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "short_term",
+      "task_key": "short_term/task_11"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "short_term",
+      "task_key": "short_term/task_12"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "short_term",
+      "task_key": "short_term/task_12"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "short_term",
+      "task_key": "short_term/task_12"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "short_term",
+      "task_key": "short_term/task_12"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "short_term",
+      "task_key": "short_term/task_12"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 3,
+      "scenario": "short_term",
+      "task_key": "short_term/task_13"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 11,
+      "scenario": "short_term",
+      "task_key": "short_term/task_13"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 11,
+      "scenario": "short_term",
+      "task_key": "short_term/task_13"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 1,
+      "scenario": "short_term",
+      "task_key": "short_term/task_13"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 1,
+      "scenario": "short_term",
+      "task_key": "short_term/task_13"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_14"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_14"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_14"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_14"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_14"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_15"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_15"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_15"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_15"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 7,
+      "scenario": "short_term",
+      "task_key": "short_term/task_15"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_16"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_16"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_16"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_16"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 8,
+      "scenario": "short_term",
+      "task_key": "short_term/task_16"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 17,
+      "scenario": "short_term",
+      "task_key": "short_term/task_17"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 17,
+      "scenario": "short_term",
+      "task_key": "short_term/task_17"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 17,
+      "scenario": "short_term",
+      "task_key": "short_term/task_17"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 17,
+      "scenario": "short_term",
+      "task_key": "short_term/task_17"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 17,
+      "scenario": "short_term",
+      "task_key": "short_term/task_17"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 11,
+      "scenario": "short_term",
+      "task_key": "short_term/task_18"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 11,
+      "scenario": "short_term",
+      "task_key": "short_term/task_18"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "short_term",
+      "task_key": "short_term/task_18"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "short_term",
+      "task_key": "short_term/task_18"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "short_term",
+      "task_key": "short_term/task_18"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 14,
+      "scenario": "short_term",
+      "task_key": "short_term/task_19"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 14,
+      "scenario": "short_term",
+      "task_key": "short_term/task_19"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 14,
+      "scenario": "short_term",
+      "task_key": "short_term/task_19"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 12,
+      "scenario": "short_term",
+      "task_key": "short_term/task_19"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 12,
+      "scenario": "short_term",
+      "task_key": "short_term/task_19"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_0"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_0"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_0"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_0"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_0"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_1"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_1"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_1"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_1"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_1"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_2"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 1,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_2"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 18,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_2"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_2"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_2"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_3"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_3"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_3"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_3"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_3"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_4"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_4"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_4"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_4"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 19,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_4"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 9,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_5"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 15,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_5"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 9,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_5"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 15,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_5"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 15,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_5"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 10,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_6"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 10,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_6"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 10,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_6"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 10,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_6"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 10,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_6"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_7"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_7"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_7"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 2,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_7"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 5,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_7"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 20,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_8"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 20,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_8"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 20,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_8"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 20,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_8"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 20,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_8"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_9"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_9"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_9"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_9"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 13,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_9"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_10"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_10"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_10"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_10"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_10"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 14,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_11"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 14,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_11"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 14,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_11"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 14,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_11"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 14,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_11"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 18,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_12"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 20,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_12"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 20,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_12"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 20,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_12"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 20,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_12"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 11,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_13"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 11,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_13"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 11,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_13"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_13"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 11,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_13"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 5,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_14"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 6,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_14"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 6,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_14"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 6,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_14"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 6,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_14"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_15"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_15"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 18,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_15"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 16,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_15"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 16,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_15"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 8,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_16"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 8,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_16"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 8,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_16"
+    },
+    {
+      "arm": "A2",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 7,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_16"
+    },
+    {
+      "arm": "A3",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 7,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_16"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 1,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_17"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_17"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_17"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_17"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_17"
+    },
+    {
+      "arm": "R1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 17,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_18"
+    },
+    {
+      "arm": "A1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 9,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_18"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 17,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_18"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 17,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_18"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 17,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_18"
+    },
+    {
+      "arm": "R1",
+      "failure_type": null,
+      "final_ranking_source": "model",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_19"
+    },
+    {
+      "arm": "A1",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_19"
+    },
+    {
+      "arm": "A1-as-of",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_19"
+    },
+    {
+      "arm": "A2",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_19"
+    },
+    {
+      "arm": "A3",
+      "failure_type": "validation_error",
+      "final_ranking_source": "fallback",
+      "rank": 12,
+      "scenario": "user_cold_start",
+      "task_key": "user_cold_start/task_19"
+    }
+  ],
+  "schema_version": 1,
+  "source_score_sha256": "b02c2a88d37d5e02d90525f1476b6063f52df05f95d7f77c14a0e1ec55873ec9"
+}

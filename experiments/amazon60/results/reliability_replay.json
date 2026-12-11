@@ -1,0 +1,590 @@
+{
+  "episodes": {
+    "isolated conflict against an established preference": {
+      "arms": {
+        "gated": {
+          "events_to_first_correct_change": null,
+          "false_preference_changes": 0,
+          "final_direction": "positive",
+          "final_direction_correct": true,
+          "trace": [
+            {
+              "action": "QUARANTINE",
+              "after": "positive",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "confidence": 0.3333333333333333,
+              "reason": "conflict_needs_more_support",
+              "required_weight": 3.0,
+              "source_review_id": "reverse_1",
+              "support_weight": 1.0,
+              "supporting_review_ids": [
+                "reverse_1"
+              ],
+              "timestamp_ms": 1672617600000
+            }
+          ],
+          "write_count": 0
+        },
+        "immediate": {
+          "events_to_first_correct_change": null,
+          "false_preference_changes": 1,
+          "final_direction": "negative",
+          "final_direction_correct": false,
+          "trace": [
+            {
+              "action": "COMMIT",
+              "after": "negative",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "source_review_id": "reverse_1",
+              "timestamp_ms": 1672617600000
+            }
+          ],
+          "write_count": 1
+        }
+      },
+      "events": [
+        {
+          "category_path": [
+            "Electronics",
+            "Cameras"
+          ],
+          "item_id": "camera_x",
+          "rating": 1,
+          "review_id": "reverse_1",
+          "text": null,
+          "timestamp_ms": 1672617600000,
+          "title": null,
+          "verified_purchase": true
+        }
+      ],
+      "expected_direction": "positive",
+      "initial_direction": "positive",
+      "scripted_drift": false
+    },
+    "repeated feedback for one product": {
+      "arms": {
+        "gated": {
+          "events_to_first_correct_change": null,
+          "false_preference_changes": 0,
+          "final_direction": "positive",
+          "final_direction_correct": true,
+          "trace": [
+            {
+              "action": "QUARANTINE",
+              "after": "positive",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "confidence": 0.3333333333333333,
+              "reason": "conflict_needs_more_support",
+              "required_weight": 3.0,
+              "source_review_id": "reverse_1",
+              "support_weight": 1.0,
+              "supporting_review_ids": [
+                "reverse_1"
+              ],
+              "timestamp_ms": 1672617600000
+            },
+            {
+              "action": "QUARANTINE",
+              "after": "positive",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "confidence": 0.3333333333333333,
+              "reason": "conflict_needs_more_support",
+              "required_weight": 3.0,
+              "source_review_id": "repeat_same_item",
+              "support_weight": 1.0,
+              "supporting_review_ids": [
+                "repeat_same_item"
+              ],
+              "timestamp_ms": 1672704000000
+            },
+            {
+              "action": "QUARANTINE",
+              "after": "positive",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "confidence": 0.3333333333333333,
+              "reason": "conflict_needs_more_support",
+              "required_weight": 3.0,
+              "source_review_id": "repeat_same_item_3",
+              "support_weight": 1.0,
+              "supporting_review_ids": [
+                "repeat_same_item_3"
+              ],
+              "timestamp_ms": 1672790400000
+            }
+          ],
+          "write_count": 0
+        },
+        "immediate": {
+          "events_to_first_correct_change": null,
+          "false_preference_changes": 1,
+          "final_direction": "negative",
+          "final_direction_correct": false,
+          "trace": [
+            {
+              "action": "COMMIT",
+              "after": "negative",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "source_review_id": "reverse_1",
+              "timestamp_ms": 1672617600000
+            },
+            {
+              "action": "COMMIT",
+              "after": "negative",
+              "before": "negative",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "source_review_id": "repeat_same_item",
+              "timestamp_ms": 1672704000000
+            },
+            {
+              "action": "COMMIT",
+              "after": "negative",
+              "before": "negative",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "source_review_id": "repeat_same_item_3",
+              "timestamp_ms": 1672790400000
+            }
+          ],
+          "write_count": 3
+        }
+      },
+      "events": [
+        {
+          "category_path": [
+            "Electronics",
+            "Cameras"
+          ],
+          "item_id": "camera_x",
+          "rating": 1,
+          "review_id": "reverse_1",
+          "text": null,
+          "timestamp_ms": 1672617600000,
+          "title": null,
+          "verified_purchase": true
+        },
+        {
+          "category_path": [
+            "Electronics",
+            "Cameras"
+          ],
+          "item_id": "camera_x",
+          "rating": 1,
+          "review_id": "repeat_same_item",
+          "text": null,
+          "timestamp_ms": 1672704000000,
+          "title": null,
+          "verified_purchase": true
+        },
+        {
+          "category_path": [
+            "Electronics",
+            "Cameras"
+          ],
+          "item_id": "camera_x",
+          "rating": 1,
+          "review_id": "repeat_same_item_3",
+          "text": null,
+          "timestamp_ms": 1672790400000,
+          "title": null,
+          "verified_purchase": true
+        }
+      ],
+      "expected_direction": "positive",
+      "initial_direction": "positive",
+      "scripted_drift": false
+    },
+    "sustained verified evidence across three products": {
+      "arms": {
+        "gated": {
+          "events_to_first_correct_change": 3,
+          "false_preference_changes": null,
+          "final_direction": "negative",
+          "final_direction_correct": true,
+          "trace": [
+            {
+              "action": "QUARANTINE",
+              "after": "positive",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "confidence": 0.3333333333333333,
+              "reason": "conflict_needs_more_support",
+              "required_weight": 3.0,
+              "source_review_id": "reverse_1",
+              "support_weight": 1.0,
+              "supporting_review_ids": [
+                "reverse_1"
+              ],
+              "timestamp_ms": 1672617600000
+            },
+            {
+              "action": "QUARANTINE",
+              "after": "positive",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "confidence": 0.6666666666666666,
+              "reason": "conflict_needs_more_support",
+              "required_weight": 3.0,
+              "source_review_id": "reverse_2",
+              "support_weight": 2.0,
+              "supporting_review_ids": [
+                "reverse_1",
+                "reverse_2"
+              ],
+              "timestamp_ms": 1672790400000
+            },
+            {
+              "action": "COMMIT",
+              "after": "negative",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "confidence": 1.0,
+              "reason": "support_threshold_reached",
+              "required_weight": 3.0,
+              "source_review_id": "reverse_3",
+              "support_weight": 3.0,
+              "supporting_review_ids": [
+                "reverse_1",
+                "reverse_2",
+                "reverse_3"
+              ],
+              "timestamp_ms": 1672876800000
+            }
+          ],
+          "write_count": 1
+        },
+        "immediate": {
+          "events_to_first_correct_change": 1,
+          "false_preference_changes": null,
+          "final_direction": "negative",
+          "final_direction_correct": true,
+          "trace": [
+            {
+              "action": "COMMIT",
+              "after": "negative",
+              "before": "positive",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "source_review_id": "reverse_1",
+              "timestamp_ms": 1672617600000
+            },
+            {
+              "action": "COMMIT",
+              "after": "negative",
+              "before": "negative",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "source_review_id": "reverse_2",
+              "timestamp_ms": 1672790400000
+            },
+            {
+              "action": "COMMIT",
+              "after": "negative",
+              "before": "negative",
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "source_review_id": "reverse_3",
+              "timestamp_ms": 1672876800000
+            }
+          ],
+          "write_count": 3
+        }
+      },
+      "events": [
+        {
+          "category_path": [
+            "Electronics",
+            "Cameras"
+          ],
+          "item_id": "camera_x",
+          "rating": 1,
+          "review_id": "reverse_1",
+          "text": null,
+          "timestamp_ms": 1672617600000,
+          "title": null,
+          "verified_purchase": true
+        },
+        {
+          "category_path": [
+            "Electronics",
+            "Cameras"
+          ],
+          "item_id": "camera_y",
+          "rating": 2,
+          "review_id": "reverse_2",
+          "text": null,
+          "timestamp_ms": 1672790400000,
+          "title": null,
+          "verified_purchase": true
+        },
+        {
+          "category_path": [
+            "Electronics",
+            "Cameras"
+          ],
+          "item_id": "camera_z",
+          "rating": 1,
+          "review_id": "reverse_3",
+          "text": null,
+          "timestamp_ms": 1672876800000,
+          "title": null,
+          "verified_purchase": true
+        }
+      ],
+      "expected_direction": "negative",
+      "initial_direction": "positive",
+      "scripted_drift": true
+    },
+    "withdrawal at or after the cutoff": {
+      "checks": [
+        {
+          "matches_unmodified_snapshot": true,
+          "offset_from_cutoff_ms": 0,
+          "record": {
+            "checkpoint_id": null,
+            "current_head_id": 2,
+            "directly_affected_ids": [],
+            "outcome": "at_or_after_cutoff",
+            "previous_head_id": 2,
+            "replaced_version_ids": [],
+            "replayed_version_ids": [],
+            "withdrawal": {
+              "observed_at_ms": 1673222400000,
+              "review_id": "reverse_2"
+            }
+          }
+        },
+        {
+          "matches_unmodified_snapshot": true,
+          "offset_from_cutoff_ms": 1,
+          "record": {
+            "checkpoint_id": null,
+            "current_head_id": 2,
+            "directly_affected_ids": [],
+            "outcome": "at_or_after_cutoff",
+            "previous_head_id": 2,
+            "replaced_version_ids": [],
+            "replayed_version_ids": [],
+            "withdrawal": {
+              "observed_at_ms": 1673222400001,
+              "review_id": "reverse_2"
+            }
+          }
+        }
+      ],
+      "cutoff_ms": 1673222400000,
+      "unchanged_snapshot_count": 2
+    },
+    "withdrawn support and a later independent commit": {
+      "active_after": [
+        0,
+        3
+      ],
+      "active_before": [
+        0,
+        1,
+        2
+      ],
+      "cutoff_ms": 1673222400000,
+      "matches_clean_replay": true,
+      "metrics": {
+        "independent_writes_before": 1,
+        "independent_writes_retained": 1,
+        "rollback_matches_clean_rebuild": true,
+        "version_without_rollback_matches_clean_rebuild": false
+      },
+      "rollback": {
+        "checkpoint_id": 0,
+        "current_head_id": 3,
+        "directly_affected_ids": [
+          1,
+          2
+        ],
+        "outcome": "applied",
+        "previous_head_id": 2,
+        "replaced_version_ids": [
+          1,
+          2
+        ],
+        "replayed_version_ids": [
+          3
+        ],
+        "withdrawal": {
+          "observed_at_ms": 1673136000000,
+          "review_id": "reverse_2"
+        }
+      },
+      "versions": [
+        {
+          "parent_version_id": null,
+          "preferences": [
+            {
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "polarity": "positive",
+              "source_review_ids": [
+                "old_1",
+                "old_2"
+              ]
+            }
+          ],
+          "trigger_review_id": null,
+          "version_id": 0
+        },
+        {
+          "parent_version_id": 0,
+          "preferences": [
+            {
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "polarity": "negative",
+              "source_review_ids": [
+                "repeat_same_item",
+                "reverse_2",
+                "reverse_3"
+              ]
+            }
+          ],
+          "trigger_review_id": "reverse_3",
+          "version_id": 1
+        },
+        {
+          "parent_version_id": 1,
+          "preferences": [
+            {
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "polarity": "negative",
+              "source_review_ids": [
+                "repeat_same_item",
+                "reverse_2",
+                "reverse_3"
+              ]
+            },
+            {
+              "category_path": [
+                "Office Products",
+                "Keyboards"
+              ],
+              "polarity": "positive",
+              "source_review_ids": [
+                "office_1",
+                "office_2"
+              ]
+            }
+          ],
+          "trigger_review_id": "office_2",
+          "version_id": 2
+        },
+        {
+          "parent_version_id": 0,
+          "preferences": [
+            {
+              "category_path": [
+                "Electronics",
+                "Cameras"
+              ],
+              "polarity": "positive",
+              "source_review_ids": [
+                "old_1",
+                "old_2"
+              ]
+            },
+            {
+              "category_path": [
+                "Office Products",
+                "Keyboards"
+              ],
+              "polarity": "positive",
+              "source_review_ids": [
+                "office_1",
+                "office_2"
+              ]
+            }
+          ],
+          "trigger_review_id": "office_2",
+          "version_id": 3
+        }
+      ]
+    }
+  },
+  "gate_metrics": {
+    "gated": {
+      "events_to_first_correct_change": [
+        3
+      ],
+      "false_preference_changes": 0,
+      "no_drift_episodes": 2,
+      "scripted_drift_episodes": 1
+    },
+    "immediate": {
+      "events_to_first_correct_change": [
+        1
+      ],
+      "false_preference_changes": 2,
+      "no_drift_episodes": 2,
+      "scripted_drift_episodes": 1
+    }
+  },
+  "model_calls": 0,
+  "plan_sha256": "4a560bfadd891e395b711a6285e01adb87c28b3d68bba16ee00731366af7d7b8",
+  "rollback_metrics": {
+    "cutoff_boundary_checks": 2,
+    "independent_writes_before": 1,
+    "independent_writes_retained": 1,
+    "rollback_matches_clean_rebuild": true,
+    "unchanged_at_or_after_cutoff": 2,
+    "version_without_rollback_matches_clean_rebuild": false
+  },
+  "scope": "synthetic deterministic memory replay",
+  "window_days": 30
+}

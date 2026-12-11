@@ -1,0 +1,58 @@
+{
+  "data_protocol": "Amazon target-event-time replay v1",
+  "first_run_indices_per_scenario": [0, 1],
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "weights_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "device": "cpu",
+  "threads": 6,
+  "temperature": 0.0,
+  "context_limit": 32768,
+  "max_new_tokens": 384,
+  "candidate_id_encoding": "original",
+  "prompt_cache": false,
+  "review_window_days": 30,
+  "ranking_arms": ["R1", "A1", "A1-as-of", "A2", "A3"],
+  "ranking_contrasts": [
+    ["R1", "A1", "Amazon field projection"],
+    ["A1", "A1-as-of", "history categories and snapshot bounds"],
+    ["A1-as-of", "A2", "short- and long-term summaries"],
+    ["A2", "A3", "gated writes to long-term preferences"]
+  ],
+  "identical_prompt_control": "Verify A3 and A4 match without a withdrawal; reuse only exact prompt and backend matches.",
+  "ranking_metrics": {
+    "hit_rate_at": [1, 3, 5],
+    "ndcg_at": [5],
+    "single_relevance_ndcg": "0 if rank > 5; otherwise 1/log2(rank+1), with rank starting at 1.",
+    "report": [
+      "scenario and pooled results",
+      "model and fallback rank sources",
+      "raw pass and final legal output rates",
+      "input and output tokens, latency, api cost"
+    ]
+  },
+  "paired_bootstrap": {
+    "seed": 42,
+    "samples": 10000,
+    "confidence_level": 0.95,
+    "unit": "task/user",
+    "pooled_strata": "scenario",
+    "resample": "same paired task indices in both arms, within each scenario"
+  },
+  "reliability_replay": {
+    "cases": [
+      "isolated conflict against an established preference",
+      "repeated feedback for one product",
+      "sustained verified evidence across three products",
+      "withdrawn support and a later independent commit",
+      "withdrawal at or after the cutoff"
+    ],
+    "gate_control": "Immediate first directional write on each valid review, using the same episode inputs.",
+    "rollback_reference": "Rebuild from the same source after removing the confirmed withdrawn review.",
+    "metrics": [
+      "false preference changes on no-drift episodes",
+      "events to first correct preference change on scripted drift episodes",
+      "rollback profile match with the clean rebuild",
+      "valid independent writes retained after rollback"
+    ]
+  }
+}
