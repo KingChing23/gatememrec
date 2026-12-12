@@ -8,7 +8,9 @@
 - 一条评论被撤回后，如何纠正由它触发的更新，同时保留其他类别的独立变化？
 - 语言模型的排序输出不合法时，如何保证提交结果合法，并让每条结果的来源可追查？
 
-![撤回相机差评后，活动版本 v3 保留键盘偏好及其两条支持评论](docs/assets/rollback-preview.png)
+[![GateMemRec 演示视频：写入门控、证据撤回与评测诊断](docs/assets/demo-cover.png)](docs/assets/GateMemRec-demo.mp4)
+
+▶ [演示视频](docs/assets/GateMemRec-demo.mp4)（3 分 10 秒，中文旁白 + 字幕）· [字幕文件](docs/assets/GateMemRec-demo.srt)：任务与问题 → 写入门控 → 撤回与重放 → 无泄漏评测 → 结果与失败诊断
 
 ## 核心能力
 
@@ -20,6 +22,8 @@
 ## 主要结果
 
 ### 受控记忆回放
+
+![撤回 camera_y 的差评后，从 v0 重放得到 v3：相机恢复正向，键盘偏好及其支持评论 office_1、office_2 保留](docs/assets/demo-rollback.png)
 
 | 检查 | 直接写入 | 门控写入 |
 | --- | --- | --- |

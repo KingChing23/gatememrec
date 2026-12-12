@@ -74,7 +74,7 @@ $run = 'runs/amazon60-regenerate'
 
 ## 作品集材料
 
-项目首页预览图在 `docs/assets/rollback-preview.png`，取自受控回放。带字幕的 3 分钟视频存于本地 `media/GateMemRec-demo.mp4`，可作为 Release 附件。公开排序摘要可从完整评分报告重新导出。
+项目首页的视频封面和受控回放截图分别是 `docs/assets/demo-cover.png`、`docs/assets/demo-rollback.png`。带中文旁白的 3 分钟演示视频为 `docs/assets/GateMemRec-demo.mp4`，字幕为同目录的 `GateMemRec-demo.srt`。公开排序摘要可从完整评分报告重新导出。
 
 ```powershell
 uv run --locked python -m gatememrec.benchmark.export_summary --run-dir runs/amazon60-original --output experiments/amazon60/results/ranking_summary.json
